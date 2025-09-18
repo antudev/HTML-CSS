@@ -1,0 +1,158 @@
+/* Estilo general del cuerpo */
+body {
+    font-family: 'Roboto', Arial, sans-serif; /* Define la fuente principal del texto */
+    margin: 20px; /* Añade un margen de 20px alrededor del cuerpo */
+    background-color: #f4f4f4; /* Establece un color de fondo gris claro */
+    color: #333; /* Define el color del texto en un tono gris oscuro */
+    line-height: 1.6; /* Ajusta el espacio entre líneas para mejorar la legibilidad */
+}
+
+/* Encabezados */
+h1 {
+    color: #2c3e50; /* Establece el color del texto del encabezado principal */
+    font-size: 2.5em; /* Define el tamaño de la fuente en 2.5 veces el tamaño base */
+    margin-bottom: 20px; /* Añade un margen inferior de 20px */
+    text-align: center; /* Centra el texto del encabezado */
+}
+
+h2 {
+    color: #34495e; /* Establece un color ligeramente más claro para los subtítulos */
+    font-size: 1.8em; /* Define el tamaño de la fuente en 1.8 veces el tamaño base */
+    margin-top: 30px; /* Añade un margen superior de 30px */
+    margin-bottom: 15px; /* Añade un margen inferior de 15px */
+}
+
+/* Párrafos */
+p {
+    margin-bottom: 20px; /* Añade un margen inferior de 20px */
+    text-align: justify; /* Justifica el texto para alinearlo a ambos lados */
+}
+
+/* Imagen responsiva */
+img {
+    max-width: 100%; /* Asegura que la imagen no exceda el ancho del contenedor */
+    height: auto; /* Mantiene la proporción original de la imagen */
+    margin: 20px auto; /* Añade un margen vertical de 20px y centra horizontalmente */
+    display: block; /* Convierte la imagen en un elemento de bloque */
+    border-radius: 8px; /* Redondea las esquinas de la imagen */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Añade una sombra suave alrededor de la imagen */
+}
+
+/* Contenedor responsivo para el iframe */
+.iframe-container {
+    position: relative; /* Establece una posición relativa para el contenedor */
+    width: 100%; /* El contenedor ocupa el 100% del ancho disponible */
+    padding-top: 56.25%; /* Mantiene una relación de aspecto 16:9 */
+    margin: 20px 0; /* Añade un margen vertical de 20px */
+}
+
+.iframe-container iframe {
+    position: absolute; /* Posiciona el iframe dentro del contenedor */
+    top: 0; /* Alinea el iframe al borde superior del contenedor */
+    left: 0; /* Alinea el iframe al borde izquierdo del contenedor */
+    width: 100%; /* El iframe ocupa el 100% del ancho del contenedor */
+    height: 100%; /* El iframe ocupa el 100% de la altura del contenedor */
+    border-radius: 12px; /* Redondea las esquinas del iframe */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Añade una sombra suave alrededor del iframe */
+}
+
+/* Botón animado */
+button {
+    background-color: #4CAF50; /* Establece un color de fondo verde */
+    border: none; /* Elimina el borde del botón */
+    color: white; /* Define el color del texto como blanco */
+    padding: 15px 32px; /* Añade relleno interno al botón */
+    text-align: center; /* Centra el texto dentro del botón */
+    font-size: 16px; /* Define el tamaño de la fuente */
+    margin: 20px auto; /* Añade un margen vertical de 20px y centra horizontalmente */
+    display: block; /* Convierte el botón en un elemento de bloque */
+    cursor: pointer; /* Cambia el cursor a una mano al pasar sobre el botón */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Añade una transición suave para el color de fondo y la transformación */
+    border-radius: 5px; /* Redondea las esquinas del botón */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Añade una sombra suave alrededor del botón */
+}
+
+button:hover {
+    background-color: #45a049; /* Cambia el color de fondo al pasar el ratón */
+    transform: scale(1.05); /* Aumenta ligeramente el tamaño del botón */
+    animation: color-change 3s infinite; /* Aplica una animación de cambio de color */
+}
+
+/* Animación para cambiar de color */
+@keyframes color-change {
+    0% {
+        background-color: #4CAF50; /* Color inicial */
+    }
+    50% {
+        background-color: #FF5733; /* Color intermedio */
+    }
+    100% {
+        background-color: #4CAF50; /* Color final */
+    }
+}
+
+/* Elemento que se mueve de derecha a izquierda */
+.moving-element {
+    position: absolute; /* Posiciona el elemento de forma absoluta */
+    top: 50%; /* Coloca el elemento en el medio vertical de la página */
+    left: 100%; /* Comienza fuera de la pantalla por la derecha */
+    transform: translateY(-50%); /* Ajusta para centrar el elemento verticalmente */
+    background-color: #FF5733; /* Color de fondo del elemento */
+    color: white; /* Color del texto */
+    padding: 10px 20px; /* Espaciado interno */
+    border-radius: 5px; /* Bordes redondeados */
+    font-size: 16px; /* Tamaño del texto */
+    animation: move-left 5s linear infinite; /* Aplica la animación */
+}
+
+/* Animación para mover el elemento de derecha a izquierda */
+@keyframes move-left {
+    0% {
+        left: 100%; /* Comienza fuera de la pantalla por la derecha */
+    }
+    100% {
+        left: -200px; /* Termina fuera de la pantalla por la izquierda */
+    }
+}
+
+/* Estilo para el botón */
+#animated-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+/* Contenedor del tooltip */
+.tooltip {
+    position: fixed; /* Posiciona el tooltip de forma fija en la ventana */
+    top: 50%; /* Centra verticalmente el tooltip en la página */
+    left: 50%; /* Centra horizontalmente el tooltip en la página */
+    transform: translate(-50%, -50%); /* Ajusta para centrarlo perfectamente */
+    display: inline-block; /* Permite que el tooltip se ajuste al contenido */
+    text-align: center; /* Centra el contenido del tooltip */
+}
+
+/* Texto del tooltip (oculto por defecto) */
+.tooltip-text {
+    visibility: hidden; /* Oculta el tooltip por defecto */
+    background-color: black; /* Fondo negro */
+    color: white; /* Texto blanco */
+    text-align: center; /* Centra el texto dentro del tooltip */
+    border-radius: 5px; /* Bordes redondeados */
+    padding: 10px; /* Espaciado interno */
+    position: absolute; /* Posiciona el texto dentro del contenedor */
+    z-index: 1; /* Asegura que el tooltip esté por encima de otros elementos */
+    top: 100%; /* Coloca el tooltip justo debajo del botón */
+    left: 50%; /* Centra horizontalmente el tooltip respecto al botón */
+    transform: translateX(-50%); /* Ajusta para centrarlo perfectamente */
+    opacity: 0; /* Oculta el tooltip inicialmente */
+    transition: opacity 0.3s ease; /* Añade una transición suave para la opacidad */
+    margin-top: 10px; /* Añade un margen entre el botón y el tooltip */
+}
+
+/* Mostrar el tooltip cuando el botón está enfocado */
+#animated-button:focus + .tooltip .tooltip-text {
+    visibility: visible; /* Muestra el tooltip */
+    opacity: 1; /* Hace visible el tooltip */
+}
